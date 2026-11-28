@@ -1,0 +1,16 @@
+{
+  "name": "best-logistic-freight-forwarder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Best Logistic Freight Forwarder Android app wrapper",
+  "scripts": {
+    "build": "echo Web assets ready",
+    "android": "npx cap add android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
